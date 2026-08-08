@@ -4,7 +4,7 @@ A multi-tool AI productivity suite built with Streamlit, combining several genui
 distinct AI technologies (not just one LLM wearing different prompts) behind a
 clean, provider-agnostic architecture.
 
-**[Live Demo](#)** *(add your Streamlit Cloud URL here after deploying)*
+**[Live Demo](https://ai-toolkit-aarya.streamlit.app)**
 
 ## Features
 
